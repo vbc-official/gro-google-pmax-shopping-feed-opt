@@ -1,0 +1,17 @@
+{
+  "name": "gro-google-pmax-shopping-feed-opt",
+  "displayName": "Optimizing Google Shopping Feeds and Performance Max Asset Groups (Tối ưu nguồn cấp Google Shopping và nhóm tài sản Performance Max)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-google-pmax-shopping-feed-opt",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Optimizing Google Shopping Feeds and Performance Max Asset Groups | Tối ưu nguồn cấp Google Shopping và nhóm tài sản Performance Max - Tối ưu dữ liệu sản phẩm trên Google Merchant",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-google-pmax-shopping-feed-opt (Tối ưu nguồn cấp Google Shopping và nhóm tài sản Performance Max) to my current task",
+    "Validate inputs and checklist for gro-google-pmax-shopping-feed-opt"
+  ]
+}
